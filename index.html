@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pipeline Flow Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pipeline Flow</h1>
+        <div class="add-task-container">
+            <input type="text" id="taskInput" placeholder="Enter new deployment task...">
+            <button id="addBtn">Add to Backlog</button>
+        </div>
+    </header>
+
+    <div class="board">
+        <div class="column" id="backlog" data-stage="backlog">
+            <h2>Backlog</h2>
+            <div class="task-list"></div>
+        </div>
+        <div class="column" id="build" data-stage="build">
+            <h2>Build</h2>
+            <div class="task-list"></div>
+        </div>
+        <div class="column" id="test" data-stage="test">
+            <h2>Test</h2>
+            <div class="task-list"></div>
+        </div>
+        <div class="column" id="deploy" data-stage="deploy">
+            <h2>Deploy</h2>
+            <div class="task-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
